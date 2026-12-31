@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     container:
       # renovate: datasource=docker depName=kalilinux/kali-rolling
-      image: "kalilinux/kali-rolling:latest@sha256:571bb05a73488fab96f19728a1d3e9e53a9e64288efcc4bd19bd0a30bdf94373"
+      image: "kalilinux/kali-rolling:latest@sha256:c10654b9e937949a5468a3989d541403dc0f51d2fb83d28dda4ab696f1541908"
     timeout-minutes: 10
     steps:
       # The checkout action needs git; the base kali-rolling image doesn't
