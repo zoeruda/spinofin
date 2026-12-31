@@ -33,7 +33,7 @@
 # tooling brew doesn't ship. impacket-scripts is also in the distrobox (which
 # exports it to the host); it's kept here too for in-sandbox AD work.
 
-FROM docker.io/kalilinux/kali-rolling:latest@sha256:571bb05a73488fab96f19728a1d3e9e53a9e64288efcc4bd19bd0a30bdf94373
+FROM docker.io/kalilinux/kali-rolling:latest@sha256:c10654b9e937949a5468a3989d541403dc0f51d2fb83d28dda4ab696f1541908
 
 RUN apt-get update \
  && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
